@@ -1,76 +1,81 @@
-# ProteinSAR — CBAC submission package (v4)
+# proteinsar-cbac
 
-Manuscript: `ProteinSAR_CBAC.tex` (elsarticle, 15 pp, 27 refs)
-Figures:    `figs/` — main figures as .pdf (vector) + .png (preview)
-Tables:     `tables/` — supplementary tables S1–S7, S9
-Scripts:    `scripts/` — everything needed to regenerate every headline number
+Analysis code and data for a study of how disease-target structural datasets are
+assembled, and what that assembly does to apparent machine-learning performance.
 
-## Build
+A set of 2,222 PDB entries retrieved for type 2 diabetes was found to carry the
+independent information of roughly twelve units, to contain 51% proteins with no
+defensible link to the disease, and to support a cross-validated AUC of 0.93 that is
+accounted for almost entirely by protein-family identity. A classifier trained on it
+reaches AUC 0.512 on an external proteome — below what sequence length alone achieves.
 
-```bash
-latexmk -pdf ProteinSAR_CBAC.tex
+The code here implements four controls intended to catch that situation before a model
+is trained: a census of what the retrieval returned, an effective sample size, ligand-site
+validation of every detected pocket, and a cluster-identity baseline evaluated alongside
+grouped cross-validation.
+
+## Layout
+
+```
+scripts/    analysis code
+data/       derived input tables (see Data provenance)
+outputs/    computed results quoted in the paper
+figs/       figures produced by scripts/fig_*.py
 ```
 
-## Reproduce the numbers
+## Reproducing the numbers
 
-`scripts/reproduce_v4.py` checks all 20 headline values in the manuscript against a
-freshly computed run and prints PASS/FAIL per value. It passes 20/20 on both machines
-used during preparation.
+`scripts/reproduce_v4.py` recomputes every headline value and prints PASS or FAIL for
+each. It reports 20/20 PASS on the machines used to prepare this work.
 
 ```bash
-python3 scripts/reproduce_v4.py <SRC> <OUT>
+python3 scripts/reproduce_v4.py data outputs
 ```
 
-`SRC` = the original data tree (read-only). `OUT` = a writable directory for outputs.
-No script writes to `SRC`.
+`data` is never written to. Every script takes the same two arguments: an input
+directory and a writable output directory. No script contains an absolute path.
 
-## Run order, if regenerating from scratch
+Requirements: Python 3.10+, numpy, pandas, scikit-learn, scipy, matplotlib. The
+embedding arm additionally needs torch and transformers.
+
+## Run order, from scratch
 
 | Step | Script | Produces |
 |---|---|---|
 | 1 | `audit_tree.sh` | read-only inventory of the data tree |
-| 2 | `curate_targets.py` | `curation_tiers.csv` — core / sensitivity / excluded |
-| 3 | `ligand_validation.py` | `ligand_validation_per_entry.csv` — DCC/DCA per entry |
-| 4 | `validated_subset.py` | the validated-subset prediction arm |
-| 5 | `silhouette.py` | entry-level vs protein-level silhouette |
+| 2 | `curate_targets.py` | curation tiers: core / sensitivity / excluded |
+| 3 | `ligand_validation.py` | DCC/DCA validation of each detected pocket |
+| 4 | `validated_subset.py` | prediction on the ligand-validated subset |
+| 5 | `silhouette.py` | clustering silhouette at entry and protein level |
 | 6 | `robust.py`, `cis.py`, `boot.py`, `splitfix.py` | jackknife, permutation, bootstrap, fold independence |
-| 7 | `atlas_core.py` | descriptive atlas on the core arm |
-| 8 | `esm_t2dm_v2.py` | ESM-2 embedding arm (see note) |
-| 8b | `esm_intervals.py` | resampling intervals for the embedding arm |
-| 9 | `pdbbind_external.py` | external validation arm (Section 3.6) |
-| 10 | `biolip_controls_v3.py` | BioLiP specificity check |
-| 11 | `fig_*.py` + `style.py` | main figures |
+| 7 | `atlas_core.py` | descriptive atlas on the curated core |
+| 8 | `esm_t2dm_v2.py` then `esm_intervals.py` | ESM-2 embedding arm and its intervals |
+| 9 | `pdbbind_external.py` | external validation on non-T2DM complexes |
+| 10 | `biolip_controls_v3.py` | specificity check on a properly powered cohort |
+| 11 | `fig_*.py` with `style.py` | figures |
+
+## Data provenance
+
+`data/` holds derived tables, not raw structures. The 2,222 PDB files are not
+redistributed here: they are retrievable from RCSB by the accessions in
+`data/P2_entry_to_uniprot.csv`. Everything needed to rerun the analysis without
+re-downloading structures is present.
+
+`data/pdbbind_benchmark_results_v2.csv` holds per-complex predictions for the external
+validation arm; the underlying PDBbind structures are not redistributed.
 
 ## Notes
 
-**`esm_t2dm_v2.py`** processes one sequence per forward pass and checkpoints every
-100 sequences, so an interrupted run resumes rather than restarting. Resuming
-reproduces a bit-identical result to an uninterrupted run. An earlier batched version
-was removed: it allocated O(L^2) attention over padding and was killed by the OOM
-killer on a 16 GB laptop.
+`esm_t2dm_v2.py` processes one sequence per forward pass and checkpoints every 25
+sequences, so an interrupted run resumes rather than restarting. A resumed run
+reproduces a bit-identical result. Loading `esm2_t12_35M_UR50D` through `AutoModel`
+warns that the masked-LM and contact heads were newly initialised; those heads are not
+used, only `last_hidden_state` from the pretrained encoder is pooled.
 
-Loading `facebook/esm2_t12_35M_UR50D` through `AutoModel` emits a
-`newly initialized` warning for the masked-LM and contact heads. Those heads are not
-used — only `last_hidden_state` from the pretrained encoder is pooled — so no
-untrained parameters contribute to the embeddings.
+`biolip_controls_v3.py` supersedes two earlier versions not included here: the first
+mis-resolved the grouping column, the second double-counted directional contact pairs.
 
-**`biolip_controls_v3.py`** supersedes two earlier versions, which have been removed:
-v1 mis-resolved the grouping column and collapsed to a single group; v2 summed
-directional pair columns and double-counted every contact. v3 uses the dedicated
-`heteroatom_proximity_pairs_le_3p5A` endpoint and groups on `cluster_rep` at 30%
-identity.
+## Citation
 
-**Figure fonts** are TeX Gyre Pagella (metric-compatible with Palatino Linotype),
-embedded as Type 42, 600 dpi. Colours are the Okabe–Ito colourblind-safe palette.
-
-## Documents
-
-- `ProteinSAR_CBAC.tex` -- main text (build on Overleaf; needs `elsarticle`)
-- `ProteinSAR_CBAC_SI.tex` -- Supplementary Information, builds anywhere with
-  `article` + `longtable`; falls back from TeX Gyre Pagella to `mathpazo` if the
-  former is absent. Compiled PDF included.
-
-## Still outstanding before submission
-
-- Zenodo deposit; DOI to replace the `% CITE: Zenodo DOI` marker in the .tex
-- Main-text PDF to be built on Overleaf
+A manuscript describing this work is under process. Citation details will be added here
+on acceptance.
