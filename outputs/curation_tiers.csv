@@ -1,0 +1,198 @@
+accession,uniprot_name,entries,tier,rationale
+P00918,CAH2_HUMAN,436,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q6B0I6,KDM4D_HUMAN,194,sensitivity,"Histone demethylase; epigenetic metabolic regulation claimed but weak, 194 entries"
+P15090,FABP4_HUMAN,182,core,"Adipocyte fatty-acid binding protein; lipid chaperone, inhibitors improve insulin sensitivity in rodent models"
+O60885,BRD4_HUMAN,175,sensitivity,"Bromodomain; adipogenesis and metabolic-inflammation literature, but 175 entries add heavy redundancy"
+P31947,1433S_HUMAN,122,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P02766,TTHY_HUMAN,118,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q6P988,NOTUM_HUMAN,65,sensitivity,NOTUM; Wnt-pathway carboxylesterase with adipogenesis and glucose-metabolism links [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+P00734,THRB_HUMAN,58,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P15121,ALDR_HUMAN,56,core,"Aldose reductase (AKR1B1); polyol pathway, established diabetic-complication target"
+O95696,BRD1_HUMAN,38,sensitivity,Bromodomain family member; indirect metabolic link
+Q92793,CBP_HUMAN,31,sensitivity,"CREBBP; metabolic gene transcription, highly pleiotropic"
+P07900,HS90A_HUMAN,29,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P25440,BRD2_HUMAN,27,sensitivity,BRD2; reported links to insulin secretion and adiposity
+P39900,MMP12_HUMAN,26,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P24941,CDK2_HUMAN,25,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P00374,DYR_HUMAN,24,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P55201,BRPF1_HUMAN,17,sensitivity,Bromodomain/PHD finger; indirect
+P05413,FABPH_HUMAN,16,core,Heart/muscle FABP (FABP3); fatty-acid handling in insulin-responsive tissue
+Q00987,MDM2_HUMAN,15,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P07711,CATL1_HUMAN,15,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P01308,INS_HUMAN,14,core,"Insulin; the hormone itself, and analogue design target"
+P01584,IL1B_HUMAN,14,sensitivity,"IL-1 beta; islet inflammation, anakinra trials in T2DM [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]"
+O15530,PDPK1_HUMAN,13,core,PDK1; node of the PI3K-AKT insulin signalling cascade
+P14174,MIF_HUMAN,12,sensitivity,MIF; inflammatory cytokine associated with insulin resistance
+O43570,CAH12_HUMAN,12,sensitivity,Carbonic anhydrase XII; CA-family metabolic links are contested
+Q07869,PPARA_HUMAN,12,core,"PPAR-alpha; fibrate receptor, lipid and glucose homeostasis"
+Q9UJM8,HAOX1_HUMAN,11,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P16083,NQO2_HUMAN,10,sensitivity,"NQO2; oxidative stress, indirect"
+P62942,FKB1A_HUMAN,9,sensitivity,FKBP1A; mTOR-complex associated
+Q99972,MYOC_HUMAN,9,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q08499,PDE4D_HUMAN,8,sensitivity,"PDE4D; cAMP signalling, roflumilast improved glycaemia in trials"
+Q9GZT9,EGLN1_HUMAN,8,sensitivity,PHD2; hypoxia signalling in adipose tissue and insulin sensitivity [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+O14757,CHK1_HUMAN,7,excluded,No defensible T2DM mechanistic or therapeutic link identified
+O60674,JAK2_HUMAN,7,sensitivity,JAK2; leptin and inflammatory signalling linked to insulin resistance [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+Q13627,DYR1A_HUMAN,7,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P00740,FA9_HUMAN,7,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q07820,MCL1_HUMAN,7,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P00915,CAH1_HUMAN,7,sensitivity,Carbonic anhydrase I; CA-family metabolic links are contested
+Q01469,FABP5_HUMAN,7,core,Epidermal FABP; compensatory lipid chaperone with FABP4 in metabolic phenotypes
+P01889,HLAB_HUMAN,6,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P53582,MAP11_HUMAN,6,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q15059,BRD3_HUMAN,6,sensitivity,Bromodomain family member; indirect metabolic link
+P00749,UROK_HUMAN,6,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P00746,CFAD_HUMAN,6,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P43405,KSYK_HUMAN,6,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P29375,KDM5A_HUMAN,6,sensitivity,"Histone demethylase; epigenetic metabolic regulation, weak"
+P18031,PTN1_HUMAN,6,core,"PTP1B; negative regulator of insulin receptor signalling, canonical T2DM target"
+P42330,AK1C3_HUMAN,5,sensitivity,AKR1C3; prostaglandin F synthase with adipogenic and insulin-sensitivity roles [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+P42574,CASP3_HUMAN,5,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P00742,FA10_HUMAN,5,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P00519,ABL1_HUMAN,5,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P53350,PLK1_HUMAN,5,excluded,No defensible T2DM mechanistic or therapeutic link identified
+O00255,MEN1_HUMAN,5,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P56817,BACE1_HUMAN,5,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P00533,EGFR_HUMAN,5,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P00747,PLMN_HUMAN,5,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P54760,EPHB4_HUMAN,5,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P03372,ESR1_HUMAN,5,sensitivity,"Estrogen receptor alpha; metabolic effects, pleiotropic"
+P13631,RARG_HUMAN,4,sensitivity,"RAR-gamma; adipogenesis, indirect"
+P22894,MMP8_HUMAN,4,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P11473,VDR_HUMAN,4,sensitivity,Vitamin D receptor; epidemiological and mechanistic links to insulin secretion [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+Q14790,CASP8_HUMAN,4,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q9Y233,PDE10_HUMAN,4,sensitivity,PDE10A; indirect
+P09960,LKHA4_HUMAN,4,sensitivity,LTA4 hydrolase; inflammatory lipid mediator
+P53041,PPP5_HUMAN,4,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P43235,CATK_HUMAN,4,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P10275,ANDR_HUMAN,4,sensitivity,"Androgen receptor; metabolic effects, pleiotropic"
+P28482,MK01_HUMAN,4,sensitivity,"ERK2; downstream of insulin receptor, highly pleiotropic"
+P06241,FYN_HUMAN,4,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P37231,PPARG_HUMAN,4,core,"PPAR-gamma; receptor for thiazolidinediones, approved T2DM drug class"
+O95271,TNKS1_HUMAN,4,sensitivity,"Tankyrase 1; Wnt/PARP, GLUT4 trafficking reported"
+Q92769,HDAC2_HUMAN,4,sensitivity,"HDAC2; metabolic gene regulation, pleiotropic"
+P43490,NAMPT_HUMAN,4,sensitivity,"NAMPT; NAD salvage, insulin secretion and sensitivity [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]"
+P31749,AKT1_HUMAN,3,core,AKT1; central insulin signalling kinase
+O76074,PDE5A_HUMAN,3,sensitivity,PDE5A; endothelial function in diabetes
+Q9NQR1,KMT5A_HUMAN,3,sensitivity,KMT5A; indirect
+O60760,HPGDS_HUMAN,3,sensitivity,Prostaglandin D synthase; adipose inflammation
+P00390,GSHR_HUMAN,3,sensitivity,Glutathione reductase; oxidative stress in diabetic complications [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+P08581,MET_HUMAN,3,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P30419,NMT1_HUMAN,3,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q99685,MGLL_HUMAN,3,sensitivity,Monoacylglycerol lipase; endocannabinoid and lipolytic control [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+P08235,MCR_HUMAN,3,core,Mineralocorticoid receptor; metabolic syndrome component
+P45452,MMP13_HUMAN,3,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P27708,PYR1_HUMAN,3,sensitivity,CAD/dihydroorotase domain; metabolic but not T2DM-specific
+Q08881,ITK_HUMAN,3,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q02127,PYRD_HUMAN,3,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q8N1Q1,CAH13_HUMAN,3,sensitivity,Carbonic anhydrase XIII; contested
+P14324,FPPS_HUMAN,3,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q8IXJ6,SIR2_HUMAN,3,sensitivity,SIRT2; NAD-dependent deacetylase in metabolic regulation [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+P36897,TGFR1_HUMAN,3,excluded,No defensible T2DM mechanistic or therapeutic link identified
+O14684,PTGES_HUMAN,3,sensitivity,Prostaglandin E synthase; adipose inflammation
+Q9H2K2,TNKS2_HUMAN,3,sensitivity,Tankyrase 2; as above
+Q9BY41,HDAC8_HUMAN,3,sensitivity,HDAC8; pleiotropic
+P24666,PPAC_HUMAN,3,sensitivity,Low-molecular-weight PTP; insulin receptor dephosphorylation reported
+UNMAPPED,UNMAPPED,3,excluded,No UniProt mapping
+Q99619,SPSB2_HUMAN,3,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P42262,GRIA2_HUMAN,3,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q16790,CAH9_HUMAN,3,sensitivity,Carbonic anhydrase IX; contested
+Q07817,B2CL1_HUMAN,3,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q9C029,TRIM7_HUMAN,3,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P34913,HYES_HUMAN,3,sensitivity,Soluble epoxide hydrolase; insulin sensitivity in rodent models
+P06401,PRGR_HUMAN,2,sensitivity,Progesterone receptor; pleiotropic
+O60218,AK1BA_HUMAN,2,sensitivity,"AKR1B10; aldo-keto reductase family, polyol pathway adjacent [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]"
+P0DP23,CALM1_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P06239,LCK_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P11940,PABP1_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q9UNA0,ATS5_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P22681,CBL_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+O15151,MDM4_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P25774,CATS_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P07148,FABPL_HUMAN,2,core,Liver FABP (FABP1); hepatic fatty-acid transport
+Q06124,PTN11_HUMAN,2,sensitivity,SHP2; insulin and leptin signalling phosphatase [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+P29350,PTN6_HUMAN,2,sensitivity,SHP1; insulin receptor signalling phosphatase [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+P14780,MMP9_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P08709,FA7_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q9UBN7,HDAC6_HUMAN,2,sensitivity,"HDAC6; metabolic and inflammatory, pleiotropic"
+O60341,KDM1A_HUMAN,2,sensitivity,"LSD1; adipocyte differentiation, weak"
+P09211,GSTP1_HUMAN,2,sensitivity,"GSTP1; oxidative stress, indirect"
+P0CG47;Q93009,UBB_HUMAN;UBP7_HUMAN,2,excluded,Entry maps to multiple chains/organisms; ambiguous assignment
+O95363,SYFM_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P0AGG8,TLDD_ECOLI,2,excluded,Mapped chain is not human
+Q04609,FOLH1_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P43133,THER_GEOSE,2,excluded,Mapped chain is not human
+O00408,PDE2A_HUMAN,2,sensitivity,PDE2A; cAMP/cGMP signalling
+P01630,KV2A6_MOUSE,2,excluded,Mapped chain is not human
+P49759,CLK1_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P10415,BCL2_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P51449,RORG_HUMAN,2,sensitivity,ROR-gamma; metabolic and inflammatory transcription factor [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+P07332,FES_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P09237,MMP7_HUMAN,2,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q96RT1,ERBIN_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P20701,ITAL_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P05091,ALDH2_HUMAN,1,sensitivity,"ALDH2; aldehyde detoxification, diabetic complication links"
+P30533,AMRP_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q16539,MK14_HUMAN,1,sensitivity,"p38-alpha; stress signalling, pleiotropic"
+O15392,BIRC5_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P07477,TRY1_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P54619,AAKG1_HUMAN,1,core,AMPK gamma-1 subunit; metformin-associated energy sensor
+O14544,SOCS6_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q9Y243,AKT3_HUMAN,1,core,AKT3; insulin signalling kinase paralogue
+P45983,MK08_HUMAN,1,sensitivity,"JNK1; obesity-induced insulin resistance, pleiotropic"
+Q8WTS6,SETD7_HUMAN,1,sensitivity,"SETD7; reported insulin-gene regulation, weak"
+P13497,BMP1_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P62149,CALM_CHICK,1,excluded,Mapped chain is not human
+P60045,PA2A3_NAJSG,1,excluded,Mapped chain is not human
+P0AEX9;P37840,MALE_ECOLI;SYUA_HUMAN,1,excluded,Entry maps to multiple chains/organisms; ambiguous assignment
+D3ZAR1,ARH_RAT,1,excluded,Mapped chain is not human
+P30838,AL3A1_HUMAN,1,sensitivity,ALDH3A1; as above
+P49327,FAS_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P23946,CMA1_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P22001,KCNA3_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q9NTG7,SIR3_HUMAN,1,sensitivity,SIRT3; mitochondrial deacetylase in metabolic regulation [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+Q13451,FKBP5_HUMAN,1,sensitivity,FKBP5; glucocorticoid signalling and metabolic phenotype
+P62136,PP1A_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P05067,A4_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P27361,MK03_HUMAN,1,sensitivity,ERK1; as above
+O75173,ATS4_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+O15164,TIF1A_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P23141,EST1_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P10145,IL8_HUMAN,1,sensitivity,IL-8; inflammatory marker in metabolic disease
+P50579,MAP2_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+O95831,AIFM1_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P36873,PP1G_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P60033,CD81_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P05164,PERM_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P00734;Q7Q3R9,THRB_HUMAN;SATPA_ANOGA,1,excluded,Mapped chain is not human
+P00800,THER_BACTH,1,excluded,Mapped chain is not human
+Q13126,MTAP_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P01375,TNFA_HUMAN,1,sensitivity,TNF-alpha; canonical mediator of obesity-induced insulin resistance [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+P14618,KPYM_HUMAN,1,sensitivity,Pyruvate kinase M2; glycolytic flux [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+O94804,STK10_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P49761,CLK3_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q15796,SMAD2_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P23458,JAK1_HUMAN,1,sensitivity,JAK1; inflammatory signalling in insulin resistance [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]
+Q15465,SHH_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P62837,UB2D2_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P35609,ACTN2_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P01116,RASK_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+O60930,RNH1_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+O00311,CDC7_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P62136;Q9UQB8,PP1A_HUMAN;BAIP2_HUMAN,1,excluded,Entry maps to multiple chains/organisms; ambiguous assignment
+P62136;Q13813;Q9C0D0,PP1A_HUMAN;SPTN1_HUMAN;PHAR1_HUMAN,1,excluded,Entry maps to multiple chains/organisms; ambiguous assignment
+P62136;Q9C0D0;Q9UQB8,PP1A_HUMAN;PHAR1_HUMAN;BAIP2_HUMAN,1,excluded,Entry maps to multiple chains/organisms; ambiguous assignment
+P11798;P35609,KCC2A_MOUSE;ACTN2_HUMAN,1,excluded,Entry maps to multiple chains/organisms; ambiguous assignment
+Q9Y5Z0,BACE2_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P15538,C11B1_HUMAN,1,sensitivity,"CYP11B1; steroidogenesis, cortisol-driven insulin resistance [demoted under STRICT: no approved T2DM drug and not a canonical insulin-pathway node]"
+P45974,UBP5_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q2FXB0,LUKEV_STAA8,1,excluded,Mapped chain is not human
+P53671,LIMK2_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P0DTD1,R1AB_SARS2,1,excluded,Mapped chain is not human
+P07858,CATB_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q9Y2U9,KLDC2_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q9UNE7,CHIP_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+P43166,CAH7_HUMAN,1,sensitivity,Carbonic anhydrase VII; contested
+P0AEX9;Q07820,MALE_ECOLI;MCL1_HUMAN,1,excluded,Entry maps to multiple chains/organisms; ambiguous assignment
+P29466,CASP1_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified
+Q8N8S7,ENAH_HUMAN,1,excluded,No defensible T2DM mechanistic or therapeutic link identified

@@ -1,0 +1,22 @@
+{
+ "n": 2000,
+ "unique_ids": 2000,
+ "positive_rate": 0.828,
+ "auc": 0.5118710327491294,
+ "auc_lo": 0.47675802737129286,
+ "auc_hi": 0.5470219978583749,
+ "contains_half": true,
+ "accuracy": 0.7765,
+ "majority_baseline": 0.828,
+ "balanced_accuracy": 0.5483583305246601,
+ "confusion": {
+  "tn": 69,
+  "fp": 275,
+  "fn": 172,
+  "tp": 1484
+ },
+ "brier": 0.22650524335999997,
+ "auc_seq_length_alone": 0.5390335355578024,
+ "spearman_prob_length": 0.04377836849685391,
+ "pred_prob_sd": 0.03988375634754078
+}

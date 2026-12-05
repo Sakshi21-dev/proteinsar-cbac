@@ -1,0 +1,19 @@
+core           14 accessions    320 entries  ( 14.4%)
+sensitivity    66 accessions    766 entries  ( 34.5%)
+excluded      117 accessions   1136 entries  ( 51.1%)
+
+Core arm, largest contributors:
+   FABP4        182
+   ALDR          56
+   FABPH         16
+   INS           14
+   PDPK1         13
+   PPARA         12
+   FABP5          7
+   PTN1           6
+   PPARG          4
+   AKT1           3
+   MCR            3
+   FABPL          2
+   AAKG1          1
+   AKT3           1
